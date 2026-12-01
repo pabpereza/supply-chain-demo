@@ -18,7 +18,7 @@ spec:
         runAsNonRoot: true
       containers:
         - name: web
-          image: docker.io/pabpereza/supply-chain-demo:dev
+          image: docker.io/pabpereza/supply-chain-demo:dev@sha256:0c3bc871396e5571b58a921ae1245bb95f14717af414249a1a4ec237109abeda
           ports:
             - containerPort: 8080
           securityContext:
